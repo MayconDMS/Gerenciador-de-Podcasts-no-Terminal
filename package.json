@@ -1,0 +1,72 @@
+{
+    "name": "gerador-de-podcasts",
+    "version": "1.0.0",
+    "description": "Gerador de Podcasts com Node.js, Typescript e API Rest",
+    "main": "index.js",
+    "directories": {
+        "doc": "docs"
+    },
+    "scripts": {
+        "start:dev": "tsx --env-file=.env src/server.ts",
+        "start:watch": "tsx watch --env-file=.env src/server.ts",
+        "dist": "tsup src/server.ts --format esm,cjs --dts --minify --clean",
+        "start:dist": "npm run dist && --env-file=.env node dist/server.js"
+    },
+    "dependencies": {
+        "acorn": "^8.17.0",
+        "any-promise": "^1.3.0",
+        "bundle-require": "^5.1.0",
+        "cac": "^6.7.14",
+        "chokidar": "^4.0.3",
+        "commander": "^4.1.1",
+        "confbox": "^0.1.8",
+        "consola": "^3.4.2",
+        "debug": "^4.4.3",
+        "esbuild": "^0.27.7",
+        "fdir": "^6.5.0",
+        "fix-dts-default-cjs-exports": "^1.0.1",
+        "joycon": "^3.1.1",
+        "lilconfig": "^3.1.3",
+        "lines-and-columns": "^1.2.4",
+        "load-tsconfig": "^0.2.5",
+        "magic-string": "^0.30.21",
+        "mlly": "^1.8.2",
+        "ms": "^2.1.3",
+        "mz": "^2.7.0",
+        "object-assign": "^4.1.1",
+        "pathe": "^2.0.3",
+        "picocolors": "^1.1.1",
+        "picomatch": "^4.0.5",
+        "pirates": "^4.0.7",
+        "pkg-types": "^1.3.1",
+        "postcss-load-config": "^6.0.1",
+        "readdirp": "^4.1.2",
+        "resolve-from": "^5.0.0",
+        "rollup": "^4.62.2",
+        "source-map": "^0.7.6",
+        "sucrase": "^3.35.1",
+        "thenify": "^3.3.1",
+        "thenify-all": "^1.6.0",
+        "tinyexec": "^0.3.2",
+        "tinyglobby": "^0.2.17",
+        "tree-kill": "^1.2.2",
+        "ts-interface-checker": "^0.1.13",
+        "ufo": "^1.6.4"
+    },
+    "devDependencies": {
+        "@types/node": "^26.1.1",
+        "tsup": "^8.5.1",
+        "tsx": "^4.23.0",
+        "typescript": "^6.0.3"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/MayconDMS/Gerenciador-de-Podcasts-no-Terminal.git"
+    },
+    "author": "",
+    "license": "ISC",
+    "bugs": {
+        "url": "https://github.com/MayconDMS/Gerenciador-de-Podcasts-no-Terminal/issues"
+    },
+    "homepage": "https://github.com/MayconDMS/Gerenciador-de-Podcasts-no-Terminal#readme"
+}
